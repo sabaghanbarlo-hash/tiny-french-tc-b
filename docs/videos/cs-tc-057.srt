@@ -1,0 +1,44 @@
+1
+00:00:21,837 --> 00:00:24,737
+Je ne trouve pas la clé.
+I can’t find the key.
+
+2
+00:00:26,137 --> 00:00:28,869
+Où as-tu regardé ?
+Where have you looked?
+
+3
+00:00:28,969 --> 00:00:32,637
+Dans la chambre, mais elle n'est pas là.
+In the bedroom, but it isn’t there.
+
+4
+00:00:33,637 --> 00:00:37,401
+Regarde sous le lit, s'il te plaît.
+Look under the bed, please.
+
+5
+00:00:49,443 --> 00:00:52,055
+Elle n'est pas sous le lit.
+It isn’t under the bed.
+
+6
+00:00:53,055 --> 00:00:56,963
+Alors, regarde près de la porte.
+Then look near the door.
+
+7
+00:00:58,463 --> 00:01:02,827
+Voilà ! Elle est sur la table.
+There it is! It’s on the table.
+
+8
+00:01:03,827 --> 00:01:07,519
+Très bien, tu as trouvé la clé !
+Very good, you found the key!
+
+9
+00:01:09,119 --> 00:01:12,427
+Merci, Marinette !
+Thank you, Marinette!

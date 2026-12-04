@@ -1,0 +1,44 @@
+1
+00:00:21,633 --> 00:00:26,309
+Bonjour Marinette, je suis nouveau dans l'entreprise.
+Hello, Marinette. I’m new at the company.
+
+2
+00:00:27,709 --> 00:00:32,433
+Bonjour Adrien. Bienvenue au bureau.
+Hello, Adrien. Welcome to the office.
+
+3
+00:00:33,833 --> 00:00:37,093
+Peux-tu m'aider avec une tâche ?
+Can you help me with a task?
+
+4
+00:00:38,093 --> 00:00:44,449
+Oui, bien sûr. Explique le problème, s'il te plaît.
+Yes, of course. Explain the problem, please.
+
+5
+00:00:56,491 --> 00:00:59,967
+Je ne sais pas remplir le document.
+I don’t know how to fill out the document.
+
+6
+00:01:00,967 --> 00:01:07,347
+D'accord. Je peux t'expliquer, puis tu vérifies le document.
+Okay. I can explain it to you, then you check the document.
+
+7
+00:01:08,947 --> 00:01:14,775
+Merci. Tu peux me montrer où signer, s'il te plaît ?
+Thanks. Can you show me where to sign, please?
+
+8
+00:01:14,875 --> 00:01:20,607
+Oui. Signe ici, puis donne-moi le document.
+Yes. Sign here, then give me the document.
+
+9
+00:01:20,707 --> 00:01:24,639
+Merci beaucoup, c'est très utile.
+Thanks a lot, that’s very helpful.

@@ -1,0 +1,44 @@
+1
+00:00:22,749 --> 00:00:27,401
+Bonjour, un billet pour la ville, s'il vous plaît.
+Hello, one ticket to the city, please.
+
+2
+00:00:28,801 --> 00:00:35,037
+Bonjour. Oui, un billet. Vous allez où ?
+Hello. Yes, one ticket. Where are you going?
+
+3
+00:00:36,437 --> 00:00:41,017
+À la ville. Combien coûte le billet ?
+To the city. How much is the ticket?
+
+4
+00:00:42,417 --> 00:00:45,557
+Un euro, s'il vous plaît.
+One euro, please.
+
+5
+00:00:58,099 --> 00:01:01,191
+Je peux payer par carte ?
+Can I pay by card?
+
+6
+00:01:02,191 --> 00:01:06,123
+Oui, vous pouvez payer par carte.
+Yes, you can pay by card.
+
+7
+00:01:07,723 --> 00:01:10,695
+Voilà, merci.
+There you go, thank you.
+
+8
+00:01:12,995 --> 00:01:18,295
+Voici le billet. Le bus va au centre-ville.
+Here is the ticket. The bus goes downtown.
+
+9
+00:01:18,395 --> 00:01:21,631
+Merci, au revoir.
+Thank you, goodbye.
