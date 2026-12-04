@@ -1,0 +1,44 @@
+1
+00:00:21,969 --> 00:00:28,421
+Bonjour, pardon. Quand est-ce que le magasin ouvre, s'il vous plaît ?
+Hello, excuse me. When does the store open, please?
+
+2
+00:00:29,821 --> 00:00:34,977
+Bonjour. Le magasin ouvre à neuf heures.
+Hello. The store opens at nine.
+
+3
+00:00:36,377 --> 00:00:39,349
+Et quand est-ce qu'il ferme ?
+And when does it close?
+
+4
+00:00:39,449 --> 00:00:42,661
+Il ferme à six heures du soir.
+It closes at six in the evening.
+
+5
+00:00:54,703 --> 00:00:58,563
+Est-ce que le magasin est ouvert le dimanche ?
+Is the store open on Sunday?
+
+6
+00:00:59,963 --> 00:01:03,991
+Le dimanche, le magasin est fermé.
+On Sunday, the store is closed.
+
+7
+00:01:05,391 --> 00:01:09,395
+Et le samedi, le magasin est ouvert ?
+And on Saturday, is the store open?
+
+8
+00:01:10,395 --> 00:01:14,639
+Oui, il est ouvert de neuf heures à six heures.
+Yes, it is open from nine to six.
+
+9
+00:01:16,239 --> 00:01:19,835
+Merci beaucoup, au revoir.
+Thank you very much, goodbye.

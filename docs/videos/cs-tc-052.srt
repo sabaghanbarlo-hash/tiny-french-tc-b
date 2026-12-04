@@ -1,0 +1,44 @@
+1
+00:00:21,465 --> 00:00:27,197
+Bonjour, Marinette. Merci pour l'invitation.
+Hello, Marinette. Thank you for the invitation.
+
+2
+00:00:28,597 --> 00:00:34,497
+Bienvenue chez nous, Adrien. Entrez, s'il vous plaît.
+Welcome to our home, Adrien. Come in, please.
+
+3
+00:00:36,097 --> 00:00:40,989
+Merci. Je peux rencontrer la famille ?
+Thank you. May I meet the family?
+
+4
+00:00:41,989 --> 00:00:47,121
+Oui, voici la famille : les parents et la sœur.
+Yes, here is the family: the parents and the sister.
+
+5
+00:00:58,763 --> 00:01:03,199
+Enchanté. Vous êtes très gentils.
+Pleased to meet you. You are very kind.
+
+6
+00:01:06,499 --> 00:01:11,487
+Merci. Vous voulez du thé ou de l'eau ?
+Thank you. Would you like tea or water?
+
+7
+00:01:12,887 --> 00:01:18,427
+De l'eau, s'il vous plaît. La maison est très belle.
+Water, please. The house is very beautiful.
+
+8
+00:01:18,527 --> 00:01:23,467
+Merci. Vous êtes chez nous, maintenant.
+Thank you. You’re at our home now.
+
+9
+00:01:25,067 --> 00:01:30,007
+Merci. Je suis très content d'être ici.
+Thank you. I’m very happy to be here.

@@ -1,0 +1,44 @@
+1
+00:00:21,633 --> 00:00:25,541
+Bonjour Marinette, tu as un stylo ?
+Hi Marinette, do you have a pen?
+
+2
+00:00:26,541 --> 00:00:31,337
+Oui, bien sûr. Tu en veux un ?
+Yes, of course. Do you want one?
+
+3
+00:00:32,337 --> 00:00:37,493
+Oui, s'il te plaît. Tu peux m'en prêter un ?
+Yes, please. Can you lend me one?
+
+4
+00:00:37,593 --> 00:00:41,357
+Bien sûr. Voilà.
+Of course. Here you go.
+
+5
+00:00:53,599 --> 00:00:58,347
+Merci. Je te le rends demain matin.
+Thanks. I'll return it tomorrow morning.
+
+6
+00:00:59,747 --> 00:01:04,759
+D'accord. Tu peux le garder aujourd'hui.
+All right. You can keep it today.
+
+7
+00:01:04,859 --> 00:01:08,335
+Merci, c'est très gentil.
+Thanks, that's very kind.
+
+8
+00:01:09,735 --> 00:01:15,251
+Pas de problème. Tu en as besoin pour le travail ?
+No problem. Do you need it for work?
+
+9
+00:01:16,251 --> 00:01:21,359
+Oui, merci. Je le rends demain matin.
+Yes, thanks. I'll return it tomorrow morning.

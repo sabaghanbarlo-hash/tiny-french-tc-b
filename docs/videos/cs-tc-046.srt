@@ -1,0 +1,44 @@
+1
+00:00:21,609 --> 00:00:25,133
+Bonjour, vous attendez le train ?
+Hello, are you waiting for the train?
+
+2
+00:00:26,133 --> 00:00:29,273
+Oui, mais il n'arrive pas.
+Yes, but it isn't arriving.
+
+3
+00:00:30,673 --> 00:00:33,333
+Vous savez pourquoi ?
+Do you know why?
+
+4
+00:00:34,733 --> 00:00:38,569
+Je ne sais pas. Et vous ?
+I don't know. And you?
+
+5
+00:00:50,211 --> 00:00:54,311
+Oui. Il est déjà tard.
+Yes. It's already late.
+
+6
+00:00:55,711 --> 00:00:58,443
+Peut-être une panne ?
+Maybe a breakdown?
+
+7
+00:00:58,543 --> 00:01:03,435
+C'est possible. Nous pouvons attendre ici.
+It's possible. We can wait here.
+
+8
+00:01:05,035 --> 00:01:10,119
+D'accord. Merci, c'est gentil.
+All right. Thank you, that's kind.
+
+9
+00:01:11,519 --> 00:01:16,195
+Avec plaisir. Il arrive bientôt ?
+You're welcome. Is it arriving soon?
