@@ -1,0 +1,44 @@
+1
+00:00:22,341 --> 00:00:26,081
+Bonjour, j’ai perdu mon livre.
+Hello, I’ve lost my book.
+
+2
+00:00:27,481 --> 00:00:31,845
+Bonjour. Où est votre livre ?
+Hello. Where is your book?
+
+3
+00:00:32,845 --> 00:00:37,545
+Je ne sais pas. Il est grand et noir.
+I don’t know. It’s big and black.
+
+4
+00:00:38,945 --> 00:00:42,685
+Vous avez une photo, s’il vous plaît ?
+Do you have a photo, please?
+
+5
+00:00:54,827 --> 00:00:58,231
+Oui, voici une photo.
+Yes, here is a photo.
+
+6
+00:00:59,831 --> 00:01:04,723
+Merci. Votre nom, s’il vous plaît ?
+Thank you. Your name, please?
+
+7
+00:01:07,023 --> 00:01:11,411
+Adrien. Le livre est dans l’avion ?
+Adrien. Is the book on the plane?
+
+8
+00:01:12,811 --> 00:01:17,967
+Peut-être. Je vais chercher votre livre maintenant.
+Maybe. I’ll look for your book now.
+
+9
+00:01:19,567 --> 00:01:24,243
+Merci beaucoup. Je suis inquiet.
+Thank you very much. I’m worried.

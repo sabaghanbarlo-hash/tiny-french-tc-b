@@ -1,0 +1,44 @@
+1
+00:00:22,017 --> 00:00:27,341
+Bonjour, je voudrais prendre l'avion aujourd'hui, s'il vous plaît.
+Hello, I’d like to take the plane today, please.
+
+2
+00:00:29,641 --> 00:00:35,469
+Bonjour. Le billet et le passeport, s'il vous plaît.
+Hello. The ticket and passport, please.
+
+3
+00:00:36,469 --> 00:00:40,521
+Oui, voici le billet et le passeport.
+Yes, here are the ticket and passport.
+
+4
+00:00:42,121 --> 00:00:46,629
+Merci. Vous avez une valise ?
+Thank you. Do you have a suitcase?
+
+5
+00:00:58,771 --> 00:01:03,831
+Oui, une valise. Je la pose ici ?
+Yes, a suitcase. Shall I put it here?
+
+6
+00:01:04,831 --> 00:01:09,195
+Oui, posez-la ici, s'il vous plaît.
+Yes, put it here, please.
+
+7
+00:01:10,795 --> 00:01:14,871
+Merci. Où est la porte ?
+Thank you. Where is the door?
+
+8
+00:01:14,971 --> 00:01:20,079
+À gauche, puis tout droit. Au revoir.
+To the left, then straight ahead. Goodbye.
+
+9
+00:01:20,179 --> 00:01:23,415
+Merci, au revoir.
+Thank you, goodbye.

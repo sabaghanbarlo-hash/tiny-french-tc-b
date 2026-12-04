@@ -1,0 +1,44 @@
+1
+00:00:21,285 --> 00:00:26,825
+Il est tard, Marinette. Tu te brosses les dents ?
+It’s late, Marinette. Are you brushing your teeth?
+
+2
+00:00:27,825 --> 00:00:31,613
+Oui, je me brosse les dents maintenant.
+Yes, I’m brushing my teeth now.
+
+3
+00:00:33,013 --> 00:00:36,417
+Et après, tu te couches ?
+And after that, are you going to bed?
+
+4
+00:00:36,517 --> 00:00:39,825
+Oui, mais je veux lire un peu.
+Yes, but I want to read a little.
+
+5
+00:00:52,767 --> 00:00:58,307
+D'accord. Tu peux lire un livre, puis dormir.
+All right. You can read a book, then sleep.
+
+6
+00:00:59,707 --> 00:01:03,831
+Tu viens me dire bonsoir, s'il te plaît ?
+Will you come say good night to me, please?
+
+7
+00:01:04,831 --> 00:01:09,603
+Bien sûr. Je viens dans la chambre.
+Of course. I’m coming into the bedroom.
+
+8
+00:01:11,203 --> 00:01:15,495
+Merci. Tu éteins la lampe ?
+Thanks. Will you turn off the lamp?
+
+9
+00:01:15,595 --> 00:01:20,367
+Oui. Dors bien, Marinette.
+Yes. Sleep well, Marinette.
