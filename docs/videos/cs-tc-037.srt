@@ -1,0 +1,44 @@
+1
+00:00:21,753 --> 00:00:25,469
+Bonjour, je cherche une veste.
+Hello, I’m looking for a jacket.
+
+2
+00:00:26,869 --> 00:00:32,121
+Bonjour. Vous voulez une veste ou un manteau ?
+Hello. Would you like a jacket or a coat?
+
+3
+00:00:33,521 --> 00:00:38,797
+Une veste, s'il vous plaît. Elle coûte combien ?
+A jacket, please. How much does it cost?
+
+4
+00:00:40,197 --> 00:00:43,049
+Elle coûte cinq euros.
+It costs five euros.
+
+5
+00:00:55,091 --> 00:01:00,175
+C'est cher. Vous avez une veste moins chère ?
+That’s expensive. Do you have a less expensive jacket?
+
+6
+00:01:01,175 --> 00:01:05,995
+Oui. Elle est moins chère et très pratique.
+Yes. It’s less expensive and very practical.
+
+7
+00:01:07,395 --> 00:01:10,631
+Je peux essayer la veste bleue ?
+Can I try on the blue jacket?
+
+8
+00:01:10,731 --> 00:01:15,023
+Bien sûr. Elle est très belle.
+Of course. It’s very beautiful.
+
+9
+00:01:16,623 --> 00:01:20,387
+Merci, mais elle est un peu grande.
+Thank you, but it’s a little big.

@@ -1,0 +1,44 @@
+1
+00:00:21,441 --> 00:00:27,437
+Bonjour, Marinette. Pardon, je viens d'arriver.
+Hello, Marinette. Sorry, I've just arrived.
+
+2
+00:00:28,837 --> 00:00:33,945
+Bonjour, Adrien. Vous avez un souci ?
+Hello, Adrien. Is something wrong?
+
+3
+00:00:34,945 --> 00:00:40,437
+Oui, il y a un embouteillage. Le bus est lent.
+Yes, there's a traffic jam. The bus is slow.
+
+4
+00:00:41,837 --> 00:00:46,417
+D'accord. Vous arrivez maintenant ?
+All right. Are you arriving now?
+
+5
+00:00:58,059 --> 00:01:03,407
+Oui, je suis au bureau. Je peux commencer.
+Yes, I'm at the office. I can start.
+
+6
+00:01:04,807 --> 00:01:10,827
+Bien. Prévenez-moi, s'il vous plaît, la prochaine fois.
+Good. Please let me know next time.
+
+7
+00:01:10,927 --> 00:01:15,867
+Oui, bien sûr. Je m'excuse.
+Yes, of course. I'm sorry.
+
+8
+00:01:17,467 --> 00:01:22,287
+Merci. Vous pouvez commencer maintenant.
+Thanks. You can start now.
+
+9
+00:01:23,887 --> 00:01:29,499
+Merci, Marinette. Je commence maintenant.
+Thank you, Marinette. I'm starting now.

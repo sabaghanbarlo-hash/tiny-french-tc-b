@@ -1,0 +1,44 @@
+1
+00:00:21,753 --> 00:00:26,405
+Bonjour, j'ai une réservation pour deux jours.
+Hello, I have a reservation for two days.
+
+2
+00:00:27,805 --> 00:00:33,225
+Bonjour, monsieur. Le nom, s'il vous plaît ?
+Hello, sir. Your name, please?
+
+3
+00:00:34,225 --> 00:00:38,661
+Adrien. Voici le document.
+Adrien. Here is the document.
+
+4
+00:00:40,261 --> 00:00:45,705
+Merci. Vous avez une réservation pour deux jours ?
+Thank you. You have a reservation for two days?
+
+5
+00:00:57,347 --> 00:01:01,855
+Oui, et je voudrais une chambre, s'il vous plaît.
+Yes, and I would like a room, please.
+
+6
+00:01:02,855 --> 00:01:07,915
+Bien sûr. Voici la clé de la chambre.
+Of course. Here is the room key.
+
+7
+00:01:09,515 --> 00:01:13,615
+Merci. Où est la chambre ?
+Thank you. Where is the room?
+
+8
+00:01:15,015 --> 00:01:18,539
+La chambre est là, à gauche.
+The room is there, on the left.
+
+9
+00:01:18,639 --> 00:01:21,875
+Merci, au revoir.
+Thank you, goodbye.

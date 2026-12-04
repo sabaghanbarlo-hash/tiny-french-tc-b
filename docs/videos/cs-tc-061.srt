@@ -1,0 +1,44 @@
+1
+00:00:21,801 --> 00:00:27,101
+Bonjour, je suis Adrien. Vous êtes nouvelle ?
+Hello, I’m Adrien. Are you new?
+
+2
+00:00:28,501 --> 00:00:35,241
+Bonjour, oui. Je suis Marinette. Enchantée.
+Hello, yes. I’m Marinette. Pleased to meet you.
+
+3
+00:00:36,641 --> 00:00:41,245
+Enchanté. Vous travaillez dans le bureau ?
+Pleased to meet you. Do you work in the office?
+
+4
+00:00:42,245 --> 00:00:47,257
+Oui, je travaille dans le bureau. Et vous ?
+Yes, I work in the office. And you?
+
+5
+00:00:59,299 --> 00:01:04,263
+Je suis un collègue. Je travaille avec vous.
+I’m a coworker. I work with you.
+
+6
+00:01:05,663 --> 00:01:09,067
+Vous êtes dans la même entreprise ?
+Are you in the same company?
+
+7
+00:01:10,067 --> 00:01:13,375
+Oui, et dans le même bureau.
+Yes, and in the same office.
+
+8
+00:01:15,675 --> 00:01:20,087
+Très bien. Vous voulez un café ?
+Very good. Would you like a coffee?
+
+9
+00:01:20,187 --> 00:01:25,727
+Oui, merci. À bientôt, Marinette.
+Yes, thank you. See you soon, Marinette.
