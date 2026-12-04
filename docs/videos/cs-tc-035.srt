@@ -1,0 +1,44 @@
+1
+00:00:21,585 --> 00:00:26,525
+Bonjour, je cherche un cadeau pour l’anniversaire d’un ami.
+Hello, I’m looking for a gift for a friend’s birthday.
+
+2
+00:00:27,925 --> 00:00:33,825
+Bonjour ! C'est pour un homme, une femme ou un enfant ?
+Hello! Is it for a man, a woman, or a child?
+
+3
+00:00:34,825 --> 00:00:39,237
+C'est pour un homme. Il aime lire.
+It’s for a man. He likes to read.
+
+4
+00:00:41,537 --> 00:00:46,621
+Un livre, alors ? C'est un beau cadeau.
+A book, then? It’s a nice gift.
+
+5
+00:01:00,463 --> 00:01:05,787
+Oui, bonne idée. Il aime aussi le chocolat.
+Yes, good idea. He also likes chocolate.
+
+6
+00:01:07,187 --> 00:01:10,903
+Vous préférez un livre ou du chocolat ?
+Do you prefer a book or chocolate?
+
+7
+00:01:12,303 --> 00:01:17,795
+Un livre, s'il vous plaît. Combien coûte le livre ?
+A book, please. How much does the book cost?
+
+8
+00:01:18,795 --> 00:01:22,151
+Le livre coûte dix euros.
+The book costs ten euros.
+
+9
+00:01:23,751 --> 00:01:26,987
+Merci, au revoir.
+Thank you, goodbye.

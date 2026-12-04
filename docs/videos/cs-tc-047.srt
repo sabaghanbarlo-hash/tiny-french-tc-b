@@ -1,0 +1,44 @@
+1
+00:00:21,561 --> 00:00:26,549
+Bonjour, je voudrais louer une voiture, s'il vous plaît.
+Hello, I’d like to rent a car, please.
+
+2
+00:00:27,949 --> 00:00:32,721
+Bonjour. Vous avez une réservation ?
+Hello. Do you have a reservation?
+
+3
+00:00:33,721 --> 00:00:38,685
+Oui, pour aujourd'hui. Où est la voiture ?
+Yes, for today. Where is the car?
+
+4
+00:00:39,685 --> 00:00:43,377
+Elle est ici, devant le bureau.
+It’s here, in front of the office.
+
+5
+00:00:55,419 --> 00:00:58,295
+La voiture est petite ?
+Is the car small?
+
+6
+00:00:59,295 --> 00:01:03,179
+Oui, elle est disponible et pratique.
+Yes, it’s available and practical.
+
+7
+00:01:04,579 --> 00:01:08,247
+Combien coûte la voiture pour une journée ?
+How much does the car cost for one day?
+
+8
+00:01:09,647 --> 00:01:14,035
+Dix euros. Voici la clé.
+Ten euros. Here is the key.
+
+9
+00:01:15,635 --> 00:01:18,007
+Merci.
+Thank you.

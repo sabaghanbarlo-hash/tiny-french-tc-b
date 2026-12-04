@@ -1,0 +1,44 @@
+1
+00:00:22,821 --> 00:00:27,473
+Bonjour, un billet pour la ville, s'il vous plaît.
+Hello, one ticket to the city, please.
+
+2
+00:00:28,873 --> 00:00:33,621
+Bonjour. Pour aujourd'hui ou demain ?
+Hello. For today or tomorrow?
+
+3
+00:00:35,021 --> 00:00:39,169
+Aujourd'hui. Quand part le train ?
+Today. When does the train leave?
+
+4
+00:00:40,569 --> 00:00:43,661
+Le train part à dix heures.
+The train leaves at ten o’clock.
+
+5
+00:00:55,803 --> 00:00:59,855
+Oui. Combien ça coûte ?
+Yes. How much does it cost?
+
+6
+00:01:00,855 --> 00:01:03,875
+Ça coûte dix euros.
+It costs ten euros.
+
+7
+00:01:05,275 --> 00:01:08,367
+Je peux payer par carte ?
+Can I pay by card?
+
+8
+00:01:09,367 --> 00:01:14,379
+Oui, bien sûr. Voici le billet.
+Yes, of course. Here is the ticket.
+
+9
+00:01:15,979 --> 00:01:19,215
+Merci, au revoir.
+Thank you, goodbye.
