@@ -1,0 +1,44 @@
+1
+00:00:21,009 --> 00:00:27,053
+Bonjour, madame. Où va le bateau, s'il vous plaît ?
+Hello, ma’am. Where is the boat going, please?
+
+2
+00:00:28,453 --> 00:00:33,441
+Bonjour, monsieur. Il va à la ville.
+Hello, sir. It’s going to the town.
+
+3
+00:00:34,841 --> 00:00:38,221
+Combien de temps faut-il pour arriver ?
+How long does it take to arrive?
+
+4
+00:00:38,321 --> 00:00:43,717
+Environ une heure. La mer est calme aujourd'hui.
+About an hour. The sea is calm today.
+
+5
+00:00:55,759 --> 00:00:58,707
+Le bateau part maintenant ?
+Is the boat leaving now?
+
+6
+00:00:59,707 --> 00:01:03,471
+Oui, il part dans cinq minutes.
+Yes, it leaves in five minutes.
+
+7
+00:01:04,871 --> 00:01:07,651
+Je peux rester ici ?
+Can I stay here?
+
+8
+00:01:07,751 --> 00:01:13,387
+Oui, bien sûr. Vous pouvez regarder la mer.
+Yes, of course. You can look at the sea.
+
+9
+00:01:14,987 --> 00:01:20,887
+Merci beaucoup, madame. C'est très agréable.
+Thank you very much, ma’am. It’s very pleasant.

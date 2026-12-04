@@ -1,0 +1,44 @@
+1
+00:00:21,633 --> 00:00:27,485
+Bonjour, madame. À la gare, s'il vous plaît.
+Hello, ma’am. To the train station, please.
+
+2
+00:00:28,885 --> 00:00:33,729
+Bonjour. Vous voulez aller à la gare ?
+Hello. Do you want to go to the train station?
+
+3
+00:00:34,729 --> 00:00:39,405
+Oui, merci. C'est loin d'ici ?
+Yes, thank you. Is it far from here?
+
+4
+00:00:40,805 --> 00:00:43,921
+Non, c'est près d'ici.
+No, it’s nearby.
+
+5
+00:00:55,963 --> 00:01:00,063
+Vous pouvez tourner à gauche, s'il vous plaît ?
+Can you turn left, please?
+
+6
+00:01:01,063 --> 00:01:06,291
+Oui. Je tourne à gauche, puis tout droit.
+Yes. I’ll turn left, then go straight.
+
+7
+00:01:07,891 --> 00:01:11,055
+D'accord, merci.
+All right, thank you.
+
+8
+00:01:12,455 --> 00:01:15,523
+Nous arrivons à la gare.
+We’re arriving at the train station.
+
+9
+00:01:15,623 --> 00:01:20,107
+Merci beaucoup. Au revoir.
+Thank you very much. Goodbye.

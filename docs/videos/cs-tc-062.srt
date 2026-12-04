@@ -1,0 +1,44 @@
+1
+00:00:21,561 --> 00:00:26,885
+Bonjour, Marinette. Tu es libre demain ?
+Hello, Marinette. Are you free tomorrow?
+
+2
+00:00:28,285 --> 00:00:33,945
+Bonjour, Adrien. Oui, je suis libre demain.
+Hello, Adrien. Yes, I’m free tomorrow.
+
+3
+00:00:34,945 --> 00:00:37,821
+Nous avons une réunion.
+We have a meeting.
+
+4
+00:00:37,921 --> 00:00:40,293
+Quand ?
+When?
+
+5
+00:00:52,335 --> 00:00:57,395
+Demain, à dix heures. Tu peux venir ?
+Tomorrow, at ten. Can you come?
+
+6
+00:00:58,395 --> 00:01:02,015
+Oui, je peux venir à dix heures.
+Yes, I can come at ten.
+
+7
+00:01:03,415 --> 00:01:05,787
+Au bureau ?
+At the office?
+
+8
+00:01:05,887 --> 00:01:10,371
+Oui, au bureau. Merci !
+Yes, at the office. Thank you!
+
+9
+00:01:11,371 --> 00:01:14,199
+À demain, alors.
+See you tomorrow, then.
